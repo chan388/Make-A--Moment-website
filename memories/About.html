@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Photography Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* FIX FOR FIXED NAVBAR */
+body {
+    background: #f9f9f9;
+    color: #333;
+    padding-top: 70px;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    font-family: Arial, sans-serif;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* ===== ABOUT HERO HEADER ===== */
+header.about-hero {
+    height: 60vh;
+    background: url("https://images.pexels.com/photos/274973/pexels-photo-274973.jpeg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+
+header.about-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+header.about-hero .content {
+    position: relative;
+    z-index: 1;
+}
+
+header.about-hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+header.about-hero p {
+    font-size: 1.2rem;
+}
+
+/* ===== ABOUT CONTENT ===== */
+.about-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.about-container h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.about-container p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    color: #444;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+    <div class="logo">
+        <a href="home.html">Make The Moment</a>
+    </div>
+    <div class="menu">
+        <a href="home.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<!-- ===== ABOUT HEADER ===== -->
+<header class="about-hero">
+    <div class="content">
+        <h1>About Me</h1>
+        <p>Turning moments into timeless memories</p>
+    </div>
+</header>
+
+<!-- ===== ABOUT TEXT ===== -->
+<div class="about-container">
+    <h2>Hello — I’m a Photographer</h2>
+
+    <p>
+        Photography is more than just a profession for me — it is my passion. 
+        I believe every photograph holds a unique story, genuine emotion, and a moment that deserves to be preserved forever.
+    </p>
+
+    <p>
+        From candid smiles to breathtaking landscapes, I focus on capturing life as it naturally unfolds. My work reflects 
+        real emotions, authentic connections, and timeless beauty.
+    </p>
+
+    <p>
+        Driven by creativity and inspired by storytelling, my goal is to preserve precious moments and present them to the world through meaningful photography.
+    </p>
+
+    <p>
+        Let’s create something beautiful together.
+    </p>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>&copy; 2025 MyPhotos. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

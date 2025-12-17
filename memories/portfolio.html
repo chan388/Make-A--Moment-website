@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Photography Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f9f9f9;
+    color: #333;
+}
+
+/* ===== NAVBAR (same as home) ===== */
+nav {
+    position: fixed;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* ===== CONTACT HEADER (SAME AS HOME HEADER STYLE) ===== */
+header#contact-hero {
+    height: 100vh;
+    background: url("https://images.pexels.com/photos/2035214/pexels-photo-2035214.jpeg") center / cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ebe9e9;
+    position: relative;
+}
+
+/* Dark overlay */
+header#contact-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 0;
+}
+
+header#contact-hero .content {
+    position: relative;
+    z-index: 1;
+}
+
+header#contact-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header#contact-hero p {
+    font-size: 1.2rem;
+}
+
+
+
+
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f2f2f2;
+    }
+
+    h1, h2 {
+        text-align: center;
+        padding: 30px 0 10px;
+    }
+
+    .gallery {
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0,0,200,0.1);
+        text-align: center;
+    }
+
+    header#contact-hero {
+    margin-top: 60px;
+}
+
+    .photo {
+        height: 200px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .card p {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    /* ---- IMAGE CLASSES (FIXED) ---- */
+    .img1  { background-image: url("https://images.pexels.com/photos/1682497/pexels-photo-1682497.jpeg"); }
+    .img2  { background-image: url("https://images.pexels.com/photos/5911280/pexels-photo-5911280.jpeg"); }
+    .img3  { background-image: url("https://images.pexels.com/photos/3171202/pexels-photo-3171202.jpeg"); }
+    .img4  { background-image: url("https://images.pexels.com/photos/1642883/pexels-photo-1642883.jpeg"); }
+    .img5  { background-image: url("https://images.pexels.com/photos/1471843/pexels-photo-1471843.jpeg"); }
+    .img6  { background-image: url("https://images.pexels.com/photos/2133/man-person-cute-young.jpg"); }
+    .img24  { background-image: url("https://images.pexels.com/photos/1129615/pexels-photo-1129615.jpeg"); }
+    .img25 { background-image: url("https://images.pexels.com/photos/236164/pexels-photo-236164.jpeg"); }
+
+    .img7  { background-image: url("https://images.pexels.com/photos/887349/pexels-photo-887349.jpeg"); }
+    .img8  { background-image: url("https://images.pexels.com/photos/1024960/pexels-photo-1024960.jpeg"); }
+    .img9  { background-image: url("https://images.pexels.com/photos/265916/pexels-photo-265916.jpeg"); }
+    .img10 { background-image: url("https://images.pexels.com/photos/2379179/pexels-photo-2379179.jpeg"); }
+    .img11 { background-image: url("https://images.pexels.com/photos/1534633/pexels-photo-1534633.jpeg"); }
+    .img12 { background-image: url("https://images.pexels.com/photos/3617551/pexels-photo-3617551.jpeg"); }
+    .img26 { background-image: url("https://images.pexels.com/photos/870866/pexels-photo-870866.jpeg"); }
+    .img27 { background-image: url("https://images.pexels.com/photos/58572/pexels-photo-58572.jpeg"); }
+
+    .img13 { background-image: url("https://images.pexels.com/photos/287240/pexels-photo-287240.jpeg"); }
+    .img14 { background-image: url("https://images.pexels.com/photos/2253821/pexels-photo-2253821.jpeg"); }
+    .img15 { background-image: url("https://images.pexels.com/photos/21014/pexels-photo.jpg"); }
+    .img16 { background-image: url("https://images.pexels.com/photos/2398220/pexels-photo-2398220.jpeg"); }
+    .img17 { background-image: url("https://images.pexels.com/photos/5627425/pexels-photo-5627425.jpeg"); }
+    .img18 { background-image: url("https://images.pexels.com/photos/9467263/pexels-photo-9467263.jpeg"); }
+    .img28 { background-image: url("https://images.pexels.com/photos/4900344/pexels-photo-4900344.jpeg"); }
+    .img29 { background-image: url("https://images.pexels.com/photos/1229753/pexels-photo-1229753.jpeg"); }
+</style>
+</head>
+
+<body>
+    <!-- NAVIGATION -->
+<nav>
+    <div class="logo">
+        <a href="home.html">Make The Moment</a>
+    </div>
+    <div class="menu">
+        <a href="home.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+
+<h1>Family Portfolio</h1>
+
+<!-- ===== Section 1 ===== -->
+<h2>Family Moments</h2>
+<div class="gallery">
+    <div class="card"><div class="photo img1"></div><p>Happy family moment</p></div>
+    <div class="card"><div class="photo img2"></div><p>Family togetherness</p></div>
+    <div class="card"><div class="photo img3"></div><p>Love and care</p></div>
+    <div class="card"><div class="photo img4"></div><p>Beautiful bond</p></div>
+    <div class="card"><div class="photo img5"></div><p>Family joy</p></div>
+    <div class="card"><div class="photo img6"></div><p>Warm memories</p></div>
+    <div class="card"><div class="photo img24"></div><p>Strong bonds</p></div>
+    <div class="card"><div class="photo img25"></div><p>Family love</p></div>
+</div>
+
+<!-- ===== Section 2 ===== -->
+<h2>Love & Togetherness</h2>
+<div class="gallery">
+    <div class="card"><div class="photo img7"></div><p>Love in Every Frame </p></div>
+    <div class="card"><div class="photo img8"></div><p>Moments Filled with Love</p></div>
+    <div class="card"><div class="photo img9"></div><p>Moments of love</p></div>
+    <div class="card"><div class="photo img10"></div><p>Forever together</p></div>
+    <div class="card"><div class="photo img11"></div><p>Captured with Heart</p></div>
+    <div class="card"><div class="photo img12"></div><p>Precious time</p></div>
+    <div class="card"><div class="photo img26"></div><p>moon light </p></div>
+    <div class="card"><div class="photo img27"></div><p>Captured with Heart</p></div>
+</div>
+
+<!-- ===== Section 3 ===== -->
+<h2>Fresh Air</h2>
+<div class="gallery">
+    <div class="card"><div class="photo img13"></div><p>Journey Within</p></div>
+    <div class="card"><div class="photo img14"></div><p>Alone, Not Lonely</p></div>
+    <div class="card"><div class="photo img15"></div><p>Walking My Own Path</p></div>
+    <div class="card"><div class="photo img16"></div><p>Lost to Find Myself</p></div>
+    <div class="card"><div class="photo img17"></div><p>Miles Before Me</p></div>
+    <div class="card"><div class="photo img18"></div><p>Silence Speaks</p></div>
+    <div class="card"><div class="photo img28"></div><p>Freedom in Solitude</p></div>
+    <div class="card"><div class="photo img29"></div><p>One Soul, Many Roads</p></div>
+</div>
+
+</body>
+</html>
